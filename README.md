@@ -18,6 +18,15 @@ flowchart TD
 - The experimental logic looks for a sequence of motion events and a change in orientation.
 - The firmware checks the sensor and records a startup baseline. An attached GSM module handles the SMS request.
 
+## Components
+
+| Component | Use | Verified model or detail |
+| --- | --- | --- |
+| LilyPad Arduino Simple | Wearable controller | ATmega328 at 8 MHz in source header |
+| MPU6050 | Motion and orientation sensing | Six-axis sensor on I2C at 0x68 |
+| SIM900A | Original SMS transport | Model listed in project notes |
+| Status LED | Local output | Firmware maps LED to digital 13 |
+
 ## Pin assignments
 
 | Board | Signal | Pin | Notes |
@@ -37,3 +46,11 @@ flowchart TD
 
 - The flow is experimental and has no documented clinical validation.
 - The original firmware is held back because it contains a personal contact value.
+
+## Release notes
+
+- The public snapshot retains local sensing and state logic. The private recipient is blank and outbound alerts are disabled until a separately reviewed test destination is configured.
+
+## Source files
+
+- [source/firmware/lily_calibration.cpp](source/firmware/lily_calibration.cpp)
