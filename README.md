@@ -2,7 +2,7 @@
 
 A LilyPad wearable prototype that combines motion and orientation data from an MPU6050 with a recovery window before requesting an SMS alert.
 
-**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete LilyPad Fall Alert Prototype guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/lilypad-fall-alert-prototype/).
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete LilyPad Fall Alert Prototype guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/fall-detection-mpu6050/).
 
 **Stage** · Firmware prototype
 
